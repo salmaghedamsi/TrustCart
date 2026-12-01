@@ -1,0 +1,24 @@
+# Environnement
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données
+data/raw/
+data/processed/
+
+# Modèles (régénérables)
+models/*.joblib
+models/*.pkl
+
+# Bases vectorielles (Phase 5)
+chroma_db/
+*.faiss
+
+# Système
+.DS_Store

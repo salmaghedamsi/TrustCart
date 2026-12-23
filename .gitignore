@@ -10,7 +10,7 @@ __pycache__/
 
 # Données
 data/raw/
-data/processed/
+data/rag/
 
 # Modèles (régénérables)
 models/*.joblib
